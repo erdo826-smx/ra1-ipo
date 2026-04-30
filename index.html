@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IPO I — Anàlisi del Sector Professional</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Suggeriment: afegeix una favicon relacionada amb tecnologia/ordinadors -->
+</head>
+<body>
+
+<!-- Barra de progrés de scroll -->
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- ============ NAVEGACIÓ ============ -->
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">IPO <span>I</span></a>
+
+  <button class="nav-toggle" id="navToggle" aria-label="Menú">
+    <span></span><span></span><span></span>
+  </button>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html" class="active">Inici</a></li>
+    <li><a href="competencies.html">Competències</a></li>
+    <li><a href="entorn.html">Entorn Professional</a></li>
+    <li><a href="reflexio.html">Reflexió</a></li>
+  </ul>
+</nav>
+
+<!-- ============ MAIN ============ -->
+<main>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-badge">✦ Itinerari Personal per l'Ocupabilitat I</div>
+    <h1>Anàlisi del<br><em>Sector Professional</em></h1>
+    <p>Exploració del perfil professional del cicle de Sistemes Microinformàtics i Xarxes (SMX), competències i entorn laboral.</p>
+    <div class="btn-group">
+      <a href="competencies.html" class="btn btn-primary">Veure competències →</a>
+      <a href="reflexio.html" class="btn btn-outline">Reflexió personal</a>
+    </div>
+  </div>
+
+  <!-- RESUM DEL CICLE -->
+  <section>
+    <div class="section-label reveal">RA 1 · Tasques avaluatives</div>
+    <h2 class="section-title reveal reveal-delay-1">El cicle formatiu<br>en un cop d'ull</h2>
+    <p class="section-subtitle reveal reveal-delay-2">Informació bàsica del títol extreta del portal TodoFP i de la unitat 1 del curs.</p>
+
+    <div class="info-row reveal reveal-delay-3">
+      <div class="info-pill">
+        <span class="label">Família</span>
+        <span class="value">Informàtica i Comunicacions</span>
+      </div>
+      <div class="info-pill">
+        <span class="label">Nivell</span>
+        <span class="value">CFGM</span>
+      </div>
+      <div class="info-pill">
+        <span class="label">Durada</span>
+        <span class="value">2.000 h</span>
+      </div>
+      <div class="info-pill">
+        <span class="label">Referent europeu</span>
+        <span class="value">CINE-3</span>
+      </div>
+    </div>
+
+    <!-- Cards principals -->
+    <div class="cards-grid">
+      <div class="card reveal">
+        <span class="card-icon">🎯</span>
+        <h3>Competència General</h3>
+        <p>Instal·lar, configurar i mantenir ordinadors i xarxes perquè funcionin correctament en entorns domèstics i empresarials de petita escala.</p>
+      </div>
+      <div class="card reveal reveal-delay-1">
+        <span class="card-icon">🛠️</span>
+        <h3>Activitats Principals</h3>
+        <p>Muntar equips, instal·lar sistemes operatius i programes, configurar xarxes locals, detectar i reparar errors, i donar suport als usuaris.</p>
+      </div>
+      <div class="card reveal reveal-delay-2">
+        <span class="card-icon">✅</span>
+        <h3>Condicions d'exercici</h3>
+        <p>Treballar amb seguretat, seguir normatives, fer la feina amb qualitat, tenir cura del material i adaptar-se als canvis tecnològics.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREGUNTES RUTA -->
+  <section style="padding-top: 0;">
+    <div class="divider"></div>
+    <br>
+    <div class="section-label reveal">Contingut del treball</div>
+    <h2 class="section-title reveal reveal-delay-1">Qüestions treballades</h2>
+    <p class="section-subtitle reveal reveal-delay-2">Les quatre qüestions principals de les tasques avaluatives, organitzades per facilitar-ne la lectura.</p>
+
+    <div class="accordion reveal">
+
+      <!-- Q1 -->
+      <div class="acc-item">
+        <div class="acc-header" onclick="toggleAcc(this)">
+          <span class="num">Qüestió 1</span>
+          <h3>Perfil professional del títol (TodoFP)</h3>
+          <svg class="acc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 12 15 18 9"/>
+          </svg>
+        </div>
+        <div class="acc-body">
+          <div class="acc-body-inner">
+            <p><strong style="color:var(--accent2)">a) Competència general</strong></p>
+            <p>La competència general és instal·lar, configurar i mantenir ordinadors i xarxes perquè funcionin bé. Les activitats principals inclouen:</p>
+            <ul>
+              <li>Muntar ordinadors i components</li>
+              <li>Instal·lar sistemes operatius i programes</li>
+              <li>Configurar xarxes locals</li>
+              <li>Detectar i reparar errors</li>
+              <li>Donar ajuda als usuaris davant problemes tècnics</li>
+            </ul>
+            <br>
+            <p><strong style="color:var(--accent2)">b) Competències professionals, personals i socials</strong></p>
+            <p>Vegeu la pàgina <a href="competencies.html" style="color:var(--accent)">Competències</a> per al desglossament complet per categories.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q2 -->
+      <div class="acc-item">
+        <div class="acc-header" onclick="toggleAcc(this)">
+          <span class="num">Qüestió 2</span>
+          <h3>Reflexió sobre l'actitud i el valor de la persona</h3>
+          <svg class="acc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 12 15 18 9"/>
+          </svg>
+        </div>
+        <div class="acc-body">
+          <div class="acc-body-inner">
+            <p>L'actitud d'una persona és molt important tant a la vida com a la feina. Una persona amb bona actitud, ganes d'aprendre i mentalitat positiva, pot millorar molt encara que al principi no en sàpiga tant. En canvi, qui sap molt però té mala actitud, pot tenir més dificultats.</p>
+            <br>
+            <p><strong style="color:var(--accent2)">Exemples del nostre entorn:</strong></p>
+            <ul>
+              <li>Un company que s'esforça i pregunta aprèn molt més ràpid</li>
+              <li>Una persona puntual i responsable és millor valorada a classe i a la feina</li>
+              <li>Un treballador amable tracta millor els clients i dóna millor imatge de l'empresa</li>
+            </ul>
+            <br>
+            <p>Vegeu la pàgina <a href="reflexio.html" style="color:var(--accent)">Reflexió</a> per ampliar aquest punt.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q3 -->
+      <div class="acc-item">
+        <div class="acc-header" onclick="toggleAcc(this)">
+          <span class="num">Qüestió 3</span>
+          <h3>Competències professionals vs. competències per a l'ocupabilitat</h3>
+          <svg class="acc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 12 15 18 9"/>
+          </svg>
+        </div>
+        <div class="acc-body">
+          <div class="acc-body-inner">
+            <p><strong style="color:var(--accent2)">Competències professionals</strong> → Habilitats tècniques específiques per fer una feina concreta.</p>
+            <ul>
+              <li>Instal·lar un sistema operatiu</li>
+              <li>Configurar una xarxa</li>
+              <li>Reparar un ordinador</li>
+              <li>Instal·lar i gestionar programes</li>
+            </ul>
+            <br>
+            <p><strong style="color:var(--accent2)">Competències per a l'ocupabilitat</strong> → Habilitats personals que ajuden a trobar feina i mantenir-la.</p>
+            <ul>
+              <li>Ser puntual i responsable</li>
+              <li>Treballar en equip</li>
+              <li>Tenir una bona actitud</li>
+              <li>Saber comunicar-se</li>
+            </ul>
+            <br>
+            <p><strong style="color:var(--accent2)">La diferència clau:</strong> les primeres son el que saps fer a la feina; les segones son com treballes i com et comportes.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Q4 -->
+      <div class="acc-item">
+        <div class="acc-header" onclick="toggleAcc(this)">
+          <span class="num">Qüestió 4</span>
+          <h3>Què és un certificat professional?</h3>
+          <svg class="acc-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 12 15 18 9"/>
+          </svg>
+        </div>
+        <div class="acc-body">
+          <div class="acc-body-inner">
+            <p>Un <strong style="color:var(--accent2)">certificat professional</strong> és un títol oficial que demostra que saps fer una feina determinada. Permet treballar en el sector sense tenir necessàriament un cicle formatiu complet.</p>
+            <br>
+            <p><strong style="color:var(--accent2)">Exemple relacionat amb SMX:</strong> <em>Operació de sistemes informàtics</em></p>
+            <p>Consisteix a aprendre a instal·lar sistemes operatius, mantenir equips informàtics, solucionar problemes bàsics i ajudar els usuaris. Permet treballar com a tècnic de suport o ajudant informàtic en empreses.</p>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /accordion -->
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <p>Treball elaborat per a l'assignatura <strong>IPO I</strong> · Cicle SMX · Curs 2024–25</p>
+  <p style="margin-top:0.4rem; font-size:0.78rem; opacity:0.5;">Anàlisi del Sector Professional — RA 1</p>
+</footer>
+
+<!-- ============ JS ============ -->
+<script>
+  /* Navbar scroll */
+  const navbar = document.getElementById('progressBar');
+  const nav    = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    const scrolled = window.scrollY;
+    const total    = document.body.scrollHeight - window.innerHeight;
+    document.getElementById('progressBar').style.width = (scrolled / total * 100) + '%';
+    nav.classList.toggle('scrolled', scrolled > 20);
+  });
+
+  /* Hamburger */
+  document.getElementById('navToggle').addEventListener('click', () => {
+    document.getElementById('navLinks').classList.toggle('open');
+  });
+
+  /* Acordió */
+  function toggleAcc(header) {
+    const item = header.closest('.acc-item');
+    const body = item.querySelector('.acc-body');
+    const isOpen = item.classList.contains('open');
+    // Tanca tots
+    document.querySelectorAll('.acc-item').forEach(i => {
+      i.classList.remove('open');
+      i.querySelector('.acc-body').style.maxHeight = null;
+    });
+    if (!isOpen) {
+      item.classList.add('open');
+      body.style.maxHeight = body.scrollHeight + 'px';
+    }
+  }
+
+  /* Reveal on scroll */
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
