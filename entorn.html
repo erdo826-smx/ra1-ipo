@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entorn Professional — IPO I</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- NAVEGACIÓ -->
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">IPO <span>I</span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menú">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Inici</a></li>
+    <li><a href="competencies.html">Competències</a></li>
+    <li><a href="entorn.html" class="active">Entorn Professional</a></li>
+    <li><a href="reflexio.html">Reflexió</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <!-- PAGE HEADER -->
+  <div class="hero" style="min-height:55vh;">
+    <div class="hero-badge">✦ Entorn Professional · Unitat 1 pàg. 20–21</div>
+    <h1>Entorn i <em>Ocupacions</em><br>del Títol SMX</h1>
+    <p>Anàlisi de l'entorn laboral, ocupacions rellevants, qualificacions professionals i mòduls associats del cicle de Sistemes Microinformàtics i Xarxes.</p>
+  </div>
+
+  <!-- DADES BÀSIQUES -->
+  <section>
+    <div class="section-label reveal">Fitxa del cicle</div>
+    <h2 class="section-title reveal reveal-delay-1">Informació general</h2>
+
+    <div class="cards-grid reveal reveal-delay-2" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+      <div class="card" style="text-align:center; padding:1.5rem 1rem;">
+        <div style="font-size:2rem; margin-bottom:0.5rem;">🏫</div>
+        <div style="color:var(--text-muted); font-size:0.8rem; text-transform:uppercase; letter-spacing:0.1em;">Família</div>
+        <div style="color:var(--accent2); font-weight:600; margin-top:0.3rem;">Informàtica i Comunicacions</div>
+      </div>
+      <div class="card" style="text-align:center; padding:1.5rem 1rem;">
+        <div style="font-size:2rem; margin-bottom:0.5rem;">📊</div>
+        <div style="color:var(--text-muted); font-size:0.8rem; text-transform:uppercase; letter-spacing:0.1em;">Nivell</div>
+        <div style="color:var(--accent2); font-weight:600; margin-top:0.3rem;">Formació Professional de Grau Mitjà</div>
+      </div>
+      <div class="card" style="text-align:center; padding:1.5rem 1rem;">
+        <div style="font-size:2rem; margin-bottom:0.5rem;">⏱️</div>
+        <div style="color:var(--text-muted); font-size:0.8rem; text-transform:uppercase; letter-spacing:0.1em;">Durada</div>
+        <div style="color:var(--accent2); font-weight:600; margin-top:0.3rem;">2.000 hores</div>
+      </div>
+      <div class="card" style="text-align:center; padding:1.5rem 1rem;">
+        <div style="font-size:2rem; margin-bottom:0.5rem;">🇪🇺</div>
+        <div style="color:var(--text-muted); font-size:0.8rem; text-transform:uppercase; letter-spacing:0.1em;">Referent europeu</div>
+        <div style="color:var(--accent2); font-weight:600; margin-top:0.3rem;">CINE-3</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPETÈNCIA GENERAL - TAULA -->
+  <section style="padding-top:0;">
+    <div class="section-label reveal">Competència General</div>
+    <h2 class="section-title reveal reveal-delay-1">Activitats i condicions d'exercici</h2>
+    <p class="section-subtitle reveal reveal-delay-2">Desglossament de la competència general en les activitats principals i les condicions en les quals s'han d'exercir.</p>
+
+    <div class="table-wrap reveal">
+      <table>
+        <thead>
+          <tr>
+            <th>Competència General</th>
+            <th>Activitats o funcions principals</th>
+            <th>Condicions de l'exercici</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Instal·lar, configurar i mantenir ordinadors i xarxes perquè funcionin correctament</td>
+            <td>
+              • Muntar ordinadors i components<br>
+              • Instal·lar sistemes operatius i programes<br>
+              • Configurar xarxes locals<br>
+              • Detectar i reparar errors<br>
+              • Donar ajuda als usuaris davant problemes
+            </td>
+            <td>
+              • Treballar de manera segura<br>
+              • Seguir normatives bàsiques<br>
+              • Fer la feina amb qualitat<br>
+              • Tenir cura del material<br>
+              • Respectar l'entorn<br>
+              • Adaptar-se als canvis tecnològics
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- OCUPACIONS -->
+  <section style="padding-top:0;">
+    <div class="section-label reveal">Mercat laboral</div>
+    <h2 class="section-title reveal reveal-delay-1">Ocupacions i llocs de treball rellevants</h2>
+    <p class="section-subtitle reveal reveal-delay-2">On pots treballar en acabar el cicle? Aquí tens les principals ocupacions del sector.</p>
+
+    <!-- Timeline d'ocupacions -->
+    <div class="timeline reveal">
+      <div class="timeline-item">
+        <h3>Tècnic instal·lador-reparador d'equips informàtics</h3>
+        <p>Munta, configura i repara equips informàtics i perifèrics per a clients particulars i empreses.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Tècnic de suport informàtic</h3>
+        <p>Ofereix suport tècnic als usuaris resolent incidències de maquinari i programari, de forma presencial o en remot.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Tècnic de xarxes de dades</h3>
+        <p>Instal·la i configura la infraestructura de xarxa local (cablejat, switches, routers, punts d'accés Wi-Fi).</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Reparador de perifèrics</h3>
+        <p>Diagnostica i repara impressores, escàners, monitors i altres dispositius perifèrics.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Comercial d'informàtica</h3>
+        <p>Assessora clients sobre productes informàtics i gestiona vendes en botigues o distribuïdors tecnològics.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Operador de sistemes</h3>
+        <p>Supervisa i manté sistemes informàtics en producció, assegurant-ne el funcionament continu.</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Tècnic de teleassistència</h3>
+        <p>Presta suport tècnic remot als usuaris per telèfon, videotrucada o eines d'accés remot.</p>
+      </div>
+    </div>
+
+    <div class="quote-block reveal" style="margin-top:3rem;">
+      Aquest títol té una bona sortida laboral i s'actualitza contínuament amb noves tecnologies, fet que garanteix la vigència de la formació en un mercat canviant.
+    </div>
+  </section>
+
+  <!-- QUALIFICACIONS I MÒDULS - TAULA COMPLETA -->
+  <section style="padding-top:0;">
+    <div class="section-label reveal">Qualificacions professionals</div>
+    <h2 class="section-title reveal reveal-delay-1">Qualificacions, UC i mòduls associats</h2>
+    <p class="section-subtitle reveal reveal-delay-2">Relació completa de les qualificacions professionals incloses al títol, els estàndards de competència (UC) i els mòduls professionals associats.</p>
+
+    <div class="table-wrap reveal">
+      <table>
+        <thead>
+          <tr>
+            <th>Qualificació Professional</th>
+            <th>Estàndard de competència (UC)</th>
+            <th>Mòdul professional associat</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Grup 1 -->
+          <tr>
+            <td rowspan="4" style="vertical-align:middle; font-weight:500; color:var(--accent2);">
+              Sistemes microinformàtics<br>
+              <span style="font-weight:400; font-size:0.85rem; color:var(--text-muted);">(IFC298_2)</span><br>
+              <span style="font-size:0.83rem; color:var(--text-muted);">Instal·lar, configurar i mantenir sistemes microinformàtics, aïllats o en xarxa, i xarxes locals en petits entorns.</span>
+            </td>
+            <td><strong style="color:var(--accent);">UC0219_2</strong><br>Instal·lar i configurar el programari de base i d'aplicació.</td>
+            <td>M01 Muntatge i manteniment d'equips<br>M02 Sistemes operatius monolloc</td>
+          </tr>
+          <tr>
+            <td><strong style="color:var(--accent);">UC0220_2</strong><br>Instal·lar, configurar i verificar elements de la xarxa local.</td>
+            <td>M04 Xarxes locals</td>
+          </tr>
+          <tr>
+            <td><strong style="color:var(--accent);">UC0221_2</strong><br>Instal·lar, configurar i mantenir paquets informàtics de propòsit general i aplicacions específiques.</td>
+            <td>M03 Aplicacions ofimàtiques</td>
+          </tr>
+          <tr>
+            <td><strong style="color:var(--accent);">UC0222_2</strong><br>Facilitar la interacció de l'usuari i la resolució d'incidències.</td>
+            <td>M05 Aplicacions web</td>
+          </tr>
+
+          <!-- Grup 2 -->
+          <tr style="background:rgba(232,200,106,0.02);">
+            <td rowspan="3" style="vertical-align:middle; font-weight:500; color:var(--accent2);">
+              Muntatge i reparació de sistemes microinformàtics<br>
+              <span style="font-weight:400; font-size:0.85rem; color:var(--text-muted);">(IFC078_2)</span><br>
+              <span style="font-size:0.83rem; color:var(--text-muted);">Muntar, instal·lar i configurar equips i perifèrics, i mantenir la seva funcionalitat.</span>
+            </td>
+            <td><strong style="color:var(--accent);">UC0957_2</strong><br>Mantenir el funcionament físic i lògic dels equips.</td>
+            <td>M01 Muntatge i manteniment d'equips</td>
+          </tr>
+          <tr style="background:rgba(232,200,106,0.02);">
+            <td><strong style="color:var(--accent);">UC0958_2</strong><br>Reparar avaries de maquinari i programari.</td>
+            <td>M01 Muntatge i manteniment d'equips<br>M07 Serveis en xarxa</td>
+          </tr>
+          <tr style="background:rgba(232,200,106,0.02);">
+            <td><strong style="color:var(--accent);">UC0959_2</strong><br>Instal·lar i configurar perifèrics i dispositius d'emmagatzematge.</td>
+            <td>M01 Muntatge i manteniment d'equips</td>
+          </tr>
+
+          <!-- Mòduls transversals -->
+          <tr>
+            <td colspan="2" style="text-align:center; font-weight:500; color:var(--accent2);">Mòduls transversals</td>
+            <td>
+              M06 Seguretat informàtica · M08 SO en xarxa<br>
+              M09 FOL · M10 EIE · M11 Síntesi · M12 FCT
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- MÒDULS EN CARDS -->
+  <section style="padding-top:0;">
+    <div class="section-label reveal">Vista ràpida</div>
+    <h2 class="section-title reveal reveal-delay-1">Tots els mòduls del cicle</h2>
+
+    <div class="cards-grid reveal">
+      <div class="card">
+        <h3 style="font-size:1rem;">M01 · Muntatge i manteniment d'equips</h3>
+        <p>Assemblatge de components, instal·lació de SO i perifèrics, reparació d'avaries físiques.</p>
+      </div>
+      <div class="card">
+        <h3 style="font-size:1rem;">M02 · Sistemes operatius monolloc</h3>
+        <p>Instal·lació, configuració i manteniment de sistemes operatius d'un sol equip.</p>
+      </div>
+      <div class="card">
+        <h3 style="font-size:1rem;">M03 · Aplicacions ofimàtiques</h3>
+        <p>Instal·lació i ús de paquets ofimàtics, full de càlcul, processador de text, presentacions.</p>
+      </div>
+      <div class="card">
+        <h3 style="font-size:1rem;">M04 · Xarxes locals</h3>
+        <p>Disseny, instal·lació i configuració d'infraestructures de xarxa local (LAN).</p>
+      </div>
+      <div class="card">
+        <h3 style="font-size:1rem;">M05 · Aplicacions web</h3>
+        <p>Gestió i manteniment de servidors web, CMS i aplicacions basades en el núvol.</p>
+      </div>
+      <div class="card">
+        <h3 style="font-size:1rem;">M06 · Seguretat informàtica</h3>
+        <p>Protecció de sistemes, xifrat, còpies de seguretat, polítiques de seguretat.</p>
+      </div>
+      <div class="card">
+        <h3 style="font-size:1rem;">M07 · Serveis en xarxa</h3>
+        <p>Configuració de serveis TCP/IP, DHCP, DNS, FTP i altres en entorns de xarxa.</p>
+      </div>
+      <div class="card">
+        <h3 style="font-size:1rem;">M08 · SO en xarxa</h3>
+        <p>Administració de sistemes operatius en entorns de xarxa amb múltiples equips.</p>
+      </div>
+      <div class="card">
+        <h3 style="font-size:1rem;">M09 FOL · M10 EIE · M11 Síntesi · M12 FCT</h3>
+        <p>Mòduls transversals: formació laboral, emprenedoria, projecte final i pràctiques en empresa.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>Treball elaborat per a l'assignatura <strong>IPO I</strong> · Cicle SMX · Curs 2024–25</p>
+</footer>
+
+<script>
+  const nav = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    const scrolled = window.scrollY;
+    const total = document.body.scrollHeight - window.innerHeight;
+    document.getElementById('progressBar').style.width = (scrolled / total * 100) + '%';
+    nav.classList.toggle('scrolled', scrolled > 20);
+  });
+  document.getElementById('navToggle').addEventListener('click', () => {
+    document.getElementById('navLinks').classList.toggle('open');
+  });
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>

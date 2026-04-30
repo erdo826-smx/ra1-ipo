@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Competències — IPO I</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- NAVEGACIÓ -->
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">IPO <span>I</span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menú">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Inici</a></li>
+    <li><a href="competencies.html" class="active">Competències</a></li>
+    <li><a href="entorn.html">Entorn Professional</a></li>
+    <li><a href="reflexio.html">Reflexió</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <!-- PAGE HEADER -->
+  <div class="hero" style="min-height:55vh;">
+    <div class="hero-badge">✦ Qüestió 1 · Perfil Professional</div>
+    <h1>Competències del<br><em>Títol SMX</em></h1>
+    <p>Desglossament complet de les competències professionals, personals i socials del cicle de Sistemes Microinformàtics i Xarxes.</p>
+  </div>
+
+  <!-- TRES CATEGORIES -->
+  <section>
+    <div class="section-label reveal">Classificació</div>
+    <h2 class="section-title reveal reveal-delay-1">Les tres categories de competències</h2>
+    <p class="section-subtitle reveal reveal-delay-2">El perfil professional del títol es desglossa en tres grans àmbits complementaris.</p>
+
+    <div class="cards-grid">
+
+      <!-- PROFESSIONALS -->
+      <div class="card reveal" style="border-top:3px solid #e8c86a;">
+        <span class="card-icon">⚙️</span>
+        <h3>Competències Professionals</h3>
+        <p style="margin-bottom:1rem;">Habilitats tècniques necessàries per exercir la professió:</p>
+        <ul style="list-style:none; color:var(--text-muted); font-size:0.93rem;">
+          <li style="padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.05);">🔧 Muntar i desmuntar equips informàtics</li>
+          <li style="padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.05);">💿 Instal·lar sistemes operatius i programes</li>
+          <li style="padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.05);">🌐 Configurar xarxes locals</li>
+          <li style="padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.05);">🔍 Fer manteniment preventiu i correctiu</li>
+          <li style="padding:0.3rem 0;">🛠️ Detectar i reparar errors de maquinari i programari</li>
+        </ul>
+      </div>
+
+      <!-- PERSONALS -->
+      <div class="card reveal reveal-delay-1" style="border-top:3px solid #82c8f0;">
+        <span class="card-icon">🧠</span>
+        <h3>Competències Personals</h3>
+        <p style="margin-bottom:1rem;">Trets de caràcter que faciliten el creixement professional:</p>
+        <ul style="list-style:none; color:var(--text-muted); font-size:0.93rem;">
+          <li style="padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.05);">✔️ Ser responsable en les tasques assignades</li>
+          <li style="padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.05);">📚 Tenir ganes d'aprendre contínuament</li>
+          <li style="padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.05);">🎯 Ser constant i persistent davant els reptes</li>
+          <li style="padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.05);">💡 Tenir iniciativa i autonomia</li>
+          <li style="padding:0.3rem 0;">🔄 Saber adaptar-se als canvis tecnològics</li>
+        </ul>
+      </div>
+
+      <!-- SOCIALS -->
+      <div class="card reveal reveal-delay-2" style="border-top:3px solid #a0e0a0;">
+        <span class="card-icon">🤝</span>
+        <h3>Competències Socials</h3>
+        <p style="margin-bottom:1rem;">Habilitats de relació i comunicació en entorns laborals:</p>
+        <ul style="list-style:none; color:var(--text-muted); font-size:0.93rem;">
+          <li style="padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.05);">👥 Treballar bé amb altres persones</li>
+          <li style="padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.05);">💬 Comunicar-se eficaçment amb clients</li>
+          <li style="padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.05);">🫂 Respectar als companys i usuaris</li>
+          <li style="padding:0.3rem 0; border-bottom:1px solid rgba(255,255,255,0.05);">🤲 Col·laborar en equips multidisciplinaris</li>
+          <li style="padding:0.3rem 0;">🆘 Ajudar els usuaris amb actitud positiva</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DIVIDER -->
+  <section style="padding-top:0; padding-bottom:0;">
+    <div class="divider"></div>
+  </section>
+
+  <!-- DIFERÈNCIA PROFESSIONALS vs OCUPABILITAT -->
+  <section>
+    <div class="section-label reveal">Qüestió 3</div>
+    <h2 class="section-title reveal reveal-delay-1">Professionals vs. Ocupabilitat</h2>
+    <p class="section-subtitle reveal reveal-delay-2">Dos tipus de competències que es complementen i que juntes defineixen un professional complet.</p>
+
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.5rem;" class="reveal">
+
+      <!-- Col 1 -->
+      <div class="card">
+        <span class="card-icon">🔩</span>
+        <h3>Competències Professionals</h3>
+        <p style="margin-bottom:1rem; font-style:italic; color:var(--text-muted);">"El que saps fer"</p>
+        <div class="divider" style="margin:0.75rem 0;"></div>
+        <p>Son les habilitats tècniques que necessites per fer una feina concreta. Sense elles, no pots exercir la professió.</p>
+        <br>
+        <p style="color:var(--text-muted); font-size:0.9rem;"><strong style="color:var(--accent2)">Exemples SMX:</strong></p>
+        <div style="margin-top:0.5rem;">
+          <span class="tag">Instal·lar SO</span>
+          <span class="tag">Configurar xarxes</span>
+          <span class="tag">Reparar maquinari</span>
+          <span class="tag">Gestionar programes</span>
+        </div>
+      </div>
+
+      <!-- Col 2 -->
+      <div class="card">
+        <span class="card-icon">🚀</span>
+        <h3>Competències per a l'Ocupabilitat</h3>
+        <p style="margin-bottom:1rem; font-style:italic; color:var(--text-muted);">"Com treballes i et comportes"</p>
+        <div class="divider" style="margin:0.75rem 0;"></div>
+        <p>Son les habilitats personals que t'ajuden a trobar feina, integrar-te en un equip i mantenir-la a llarg termini.</p>
+        <br>
+        <p style="color:var(--text-muted); font-size:0.9rem;"><strong style="color:var(--accent2)">Exemples:</strong></p>
+        <div style="margin-top:0.5rem;">
+          <span class="tag">Puntualitat</span>
+          <span class="tag">Treball en equip</span>
+          <span class="tag">Actitud positiva</span>
+          <span class="tag">Comunicació</span>
+          <span class="tag">Responsabilitat</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CERTIFICAT PROFESSIONAL -->
+  <section style="padding-top:0;">
+    <div class="section-label reveal">Qüestió 4</div>
+    <h2 class="section-title reveal reveal-delay-1">Certificat Professional</h2>
+    <p class="section-subtitle reveal reveal-delay-2">Una via alternativa per acreditar competències sense un cicle formatiu complet.</p>
+
+    <div class="card reveal" style="max-width:700px; border-left:3px solid var(--accent);">
+      <span class="card-icon">📜</span>
+      <h3>Definició</h3>
+      <p>Un <strong style="color:var(--accent2)">certificat professional</strong> és un títol oficial que demostra que una persona sap fer una feina determinada. Permet accedir al mercat laboral sense disposar necessàriament d'un cicle formatiu complet.</p>
+    </div>
+
+    <br>
+
+    <div class="card reveal reveal-delay-1" style="max-width:700px; background: rgba(232,200,106,0.05); border-color: rgba(232,200,106,0.4);">
+      <span class="card-icon">💻</span>
+      <h3>Exemple relacionat amb SMX</h3>
+      <p style="color:var(--accent); font-weight:600; margin-bottom:0.75rem;">Operació de sistemes informàtics</p>
+      <p>Consisteix en:</p>
+      <ul style="list-style:none; margin-top:0.5rem; color:var(--text-muted); font-size:0.93rem;">
+        <li style="padding:0.3rem 0;">📥 Aprendre a instal·lar sistemes operatius</li>
+        <li style="padding:0.3rem 0;">🖥️ Mantenir equips informàtics</li>
+        <li style="padding:0.3rem 0;">🐛 Solucionar problemes bàsics de maquinari i programari</li>
+        <li style="padding:0.3rem 0;">👤 Ajudar i orientar els usuaris</li>
+      </ul>
+      <br>
+      <p style="color:var(--text-muted); font-size:0.9rem;"><strong style="color:var(--accent2)">Sortides laborals:</strong> Tècnic de suport, ajudant informàtic en empreses.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>Treball elaborat per a l'assignatura <strong>IPO I</strong> · Cicle SMX · Curs 2024–25</p>
+</footer>
+
+<script>
+  /* Navbar */
+  const nav = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    const scrolled = window.scrollY;
+    const total = document.body.scrollHeight - window.innerHeight;
+    document.getElementById('progressBar').style.width = (scrolled / total * 100) + '%';
+    nav.classList.toggle('scrolled', scrolled > 20);
+  });
+  document.getElementById('navToggle').addEventListener('click', () => {
+    document.getElementById('navLinks').classList.toggle('open');
+  });
+  /* Reveal */
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  /* Responsive 2 columns → 1 */
+  function fixGrid() {
+    const twoCol = document.querySelector('[style*="grid-template-columns:1fr 1fr"]');
+    if (twoCol && window.innerWidth < 640) {
+      twoCol.style.gridTemplateColumns = '1fr';
+    } else if (twoCol) {
+      twoCol.style.gridTemplateColumns = '1fr 1fr';
+    }
+  }
+  window.addEventListener('resize', fixGrid);
+  fixGrid();
+</script>
+</body>
+</html>
